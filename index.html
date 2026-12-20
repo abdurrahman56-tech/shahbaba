@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shah Baba | Pana Flex & Printers</title>
+  <meta name="description" content="Shah Baba Pana Flex & Printers — wedding invitations, business stationery, stamps, and large-format flex printing.">
+  <meta name="theme-color" content="#120d10">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Nastaliq+Urdu:wght@400;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Shah Baba logo">
+        <span>
+          <strong>SHAH BABA</strong>
+          <small data-i18n="brand.tag">Pana Flex & Printers</small>
+        </span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="index.html" data-page="home" data-i18n="nav.home">Home</a>
+        <a href="services.html" data-page="services" data-i18n="nav.services">Services</a>
+        <a href="gallery.html" data-page="gallery" data-i18n="nav.gallery">Gallery</a>
+        <a href="about.html" data-page="about" data-i18n="nav.about">About Us</a>
+        <a href="contact.html" data-page="contact" data-i18n="nav.contact">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn nav-cta" href="contact.html" data-i18n="nav.quote">Get a Quote</a>
+        <button class="lang-btn" id="langBtn" type="button">اردو</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="container hero-inner">
+        <div class="eyebrow" data-i18n="hero.eyebrow">Print • Design • Elegance</div>
+        <h1 data-i18n="hero.title">Make Every Moment <em>Unforgettable.</em></h1>
+        <p data-i18n="hero.text">Premium wedding invitations, business stationery and creative printing — crafted with detail, finished with pride.</p>
+        <div class="hero-actions">
+          <a class="btn" href="services.html" data-i18n="hero.cta1">Explore Services</a>
+          <a class="btn btn-outline" href="contact.html" data-i18n="hero.cta2">Contact Us</a>
+        </div>
+        <div class="hero-meta">
+          <div><b data-i18n="hero.stat1">Custom Design</b><span data-i18n="hero.stat1s">Made for your occasion</span></div>
+          <div><b data-i18n="hero.stat2">Premium Finish</b><span data-i18n="hero.stat2s">Gold foil, emboss and more</span></div>
+          <div><b data-i18n="hero.stat3">WhatsApp Orders</b><span data-i18n="hero.stat3s">Fast reply on 0300 601 1044</span></div>
+        </div>
+        <div class="dots">
+          <button class="active" type="button" aria-label="Slide 1"></button>
+          <button type="button" aria-label="Slide 2"></button>
+          <button type="button" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-grid">
+        <div class="trust-item"><b>01</b><span data-i18n="trust.1">Premium Finish</span></div>
+        <div class="trust-item"><b>02</b><span data-i18n="trust.2">Custom Design</span></div>
+        <div class="trust-item"><b>03</b><span data-i18n="trust.3">Fine Details</span></div>
+        <div class="trust-item"><b>04</b><span data-i18n="trust.4">Personal Service</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow" data-i18n="home.services.kicker">What we create</div>
+          <h2 data-i18n="home.services.title">Signature printing services</h2>
+          <p data-i18n="home.services.text">From wedding invitations to shop banners, every job is designed and printed with care.</p>
+        </div>
+        <div class="grid-3" id="serviceGrid" data-limit="6"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container split">
+        <img src="assets/services/simple-wedding-cards.jpg" alt="Wedding invitation styling">
+        <div>
+          <div class="eyebrow" data-i18n="home.about.kicker">About Shah Baba</div>
+          <h2 class="display" data-i18n="home.about.title">Crafted with care. Printed with pride.</h2>
+          <p class="lead" data-i18n="home.about.text">We bring your ideas to life through thoughtful design and quality printing. From wedding invitations to business essentials, every detail matters.</p>
+          <ul class="check-list">
+            <li data-i18n="about.v1">Occasion-ready design</li>
+            <li data-i18n="about.v2">Business-ready finish</li>
+            <li data-i18n="about.v3">Clear communication</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-dark" href="about.html" data-i18n="home.about.cta">Read our story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow" data-i18n="home.process.kicker">How it works</div>
+          <h2 data-i18n="home.process.title">A simple path from idea to print</h2>
+        </div>
+        <div class="grid-4">
+          <article class="process-card reveal"><div class="num">1</div><h3 data-i18n="process.1">Share your idea</h3><p data-i18n="process.1t">Send your text, size, and reference on WhatsApp or the quote form.</p></article>
+          <article class="process-card reveal"><div class="num">2</div><h3 data-i18n="process.2">Design and proof</h3><p data-i18n="process.2t">We prepare the layout and confirm the details before printing.</p></article>
+          <article class="process-card reveal"><div class="num">3</div><h3 data-i18n="process.3">Print and finish</h3><p data-i18n="process.3t">Your order is printed with the selected paper, foil, or flex finish.</p></article>
+          <article class="process-card reveal"><div class="num">4</div><h3 data-i18n="process.4">Collect your order</h3><p data-i18n="process.4t">Pick up from the shop. Delivery is coming soon.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow" data-i18n="home.gallery.kicker">Selected collection</div>
+          <h2 data-i18n="home.gallery.title">A look at our work</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid" data-limit="6"></div>
+        <div class="cta-row" style="justify-content:center">
+          <a class="btn btn-dark" href="gallery.html" data-i18n="home.gallery.cta">View full gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <div class="eyebrow">Shah Baba</div>
+            <h2 data-i18n="cta.title">Ready to print something beautiful?</h2>
+            <p data-i18n="cta.text">Share your design, quantity, and deadline. We will guide you on WhatsApp.</p>
+          </div>
+          <a class="btn" href="contact.html" data-i18n="cta.btn">Request a quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SHAH BABA</h3>
+        <p data-i18n="footer.about">Premium wedding invitations, business printing, stamps, and pana flex work with a personal finish.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.links">Explore</h4>
+        <div class="footer-links">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About Us</a>
+          <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.services">Services</h4>
+        <div class="footer-links">
+          <a href="services.html" data-i18n="footer.s1">Wedding Cards</a>
+          <a href="services.html" data-i18n="footer.s2">Business Printing</a>
+          <a href="services.html" data-i18n="footer.s3">Stamps</a>
+          <a href="services.html" data-i18n="footer.s4">Pana Flex</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <div class="footer-contact">
+          <a href="tel:+923006011044">0300 601 1044</a>
+          <a href="https://wa.me/923006011044" target="_blank" rel="noopener">WhatsApp</a>
+          <span data-i18n="footer.hours">Call or WhatsApp for shop timings.</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year></span> <span data-i18n="footer.copy">Shah Baba Pana Flex & Printers</span></span>
+      <a href="contact.html" data-i18n="nav.quote">Get a Quote</a>
+    </div>
+  </footer>
+
+  <div class="float-actions">
+    <button class="float-btn to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+    <a class="float-btn whatsapp" href="https://wa.me/923006011044" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 2.1 17.7L1 23l5.4-1.1A11 11 0 0 0 20.5 3.5zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-3.2.7.7-3.1-.2-.3A9 9 0 1 1 12 20.5zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.1-.3c0-.1 0-.3-.1-.4s-.6-1.4-.8-1.9-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3s-.9.9-.9 2.1.9 2.4 1 2.6a10.4 10.4 0 0 0 4 3.5c1.5.6 1.8.5 2.1.5s1.1-.4 1.3-.9.2-.8.1-.9-.2-.2-.5-.3z"/></svg>
+    </a>
+  </div>
+
+  <div class="modal" id="serviceModal">
+    <div class="modal-card">
+      <small data-modal-kicker></small>
+      <h3 data-modal-title></h3>
+      <p data-modal-summary></p>
+      <div class="modal-list" data-modal-list></div>
+      <div class="cta-row">
+        <a class="btn" data-modal-quote href="contact.html" data-i18n="services.quote">Request this service</a>
+        <button class="btn btn-ghost" type="button" data-close-modal data-i18n="modal.close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox"><img alt=""></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
