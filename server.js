@@ -24,7 +24,8 @@ const MIME = {
 
 function serveStatic(req, res) {
   const urlPath = decodeURIComponent((req.url || "/").split("?")[0]);
-  let filePath = path.join(ROOT, urlPath === "/" ? "index.html" : urlPath);
+  const relativePath = urlPath === "/" ? "index.html" : urlPath.replace(/^\/+/, "");
+  let filePath = path.join(ROOT, relativePath);
   if (!filePath.startsWith(ROOT)) {
     res.writeHead(403);
     return res.end("Forbidden");
